@@ -28,16 +28,16 @@ sentence-transformers==3.0.1  # all-MiniLM-L6-v2: 384 dims, ~90MB RAM, muy rápi
 torch==2.3.0                  # Backend de sentence-transformers (CPU-only por defecto)
 
 # ─── Procesamiento de documentos ──────────────────────────────────────────
-pypdf==4.2.0              # Extrae texto de PDFs con texto seleccionable.
+pypdf==6.21.4             # Extrae texto de PDFs con texto seleccionable.
 pdf2image==1.17.0         # Convierte páginas PDF a imágenes (necesita poppler en el SO)
 pytesseract==0.3.13       # OCR con Tesseract: fallback para PDFs escaneados o de Canva
 python-docx==1.1.0        # Lee archivos .docx (Word)
-python-multipart==0.0.9   # Para recibir archivos en FastAPI (multipart/form-data)
+python-multipart==0.0.31  # Para recibir archivos en FastAPI (multipart/form-data)
 
 # ─── Utilidades ───────────────────────────────────────────────────────────
 pydantic==2.7.1           # Validación de datos. FastAPI lo usa internamente.
 pydantic-settings==2.3.0  # Leer configuración desde .env con tipado
-python-dotenv==1.0.1      # Cargar variables de entorno desde .env
+python-dotenv==1.2.2     # Cargar variables de entorno desde .env
 httpx==0.27.0             # Cliente HTTP async
 duckduckgo-search==6.2.1  # Web search fallback si Tavily no está configurado
 tavily-python==0.3.9      # Búsqueda web de calidad para LLMs (recomendado)
